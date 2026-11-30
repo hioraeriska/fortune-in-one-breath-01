@@ -5,9 +5,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const FORTUNE =
+const FORTUNE_LINE =
   "The feed will forget you by morning; the person beside you will not.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), FORTUNE, "utf8");
+writeFileSync(join(outDir, "entry.txt"), FORTUNE_LINE, "utf8");
